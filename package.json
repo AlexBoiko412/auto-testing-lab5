@@ -1,0 +1,19 @@
+{
+  "name": "auto-testing-lab5",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.5",
+    "babel-jest": "^30.4.1",
+    "jest": "^30.4.2",
+    "puppeteer": "^21.11.0"
+  },
+  "main": "ui.test.js"
+}
